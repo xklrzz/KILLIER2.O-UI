@@ -1,7 +1,7 @@
 -- Loading Screen
 loadstring(game:HttpGet("https://raw.githubusercontent.com/xklrzz/KILLIER2.O-UI/refs/heads/main/Loading%20UI"))()
 pcall(function() loadstring(game:HttpGet("https://scriptblox.com/ingest/clientv2.lua"))("proj_334570f7c8b4", "1.0.0", false) end)
-loadstring(game:HttpGet("https://vss.pandauth.com/kv/8bacbecbdf57cb59"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/xklrzz/KILLIER2.O-UI/refs/heads/main/UI"))()
 stoploading()
 
 add_label("Build a Boat")
